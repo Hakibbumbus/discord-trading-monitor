@@ -1,4 +1,4 @@
-# 📈 Discord Trading Monitor
+# Discord Trading Monitor
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
@@ -6,18 +6,18 @@
 
 A sophisticated Discord automation tool that monitors trading channels, parses trade messages using AI, and integrates with external APIs for seamless trade tracking and analysis.
 
-## ✨ Features
+## Features
 
-- **🤖 Intelligent Trade Detection**: Uses OpenAI GPT-3.5-turbo to parse and understand trading messages
-- **🔍 Smart Duplicate Prevention**: Advanced fuzzy matching to prevent duplicate trade alerts
-- **⚡ Real-time Monitoring**: Live Discord message monitoring with Selenium WebDriver
-- **🎯 Verified Trader Support**: Configurable whitelist of trusted trading sources
-- **🔄 Session Management**: Persistent Discord login with cookie support
-- **📊 Trade Analytics**: Comprehensive trade data extraction for stocks and options
-- **🔌 API Integration**: RESTful API endpoints for external system integration
-- **💾 Persistent Storage**: Built-in caching and signature-based deduplication
+- **Intelligent Trade Detection**: Uses OpenAI GPT-3.5-turbo to parse and understand trading messages
+- **Smart Duplicate Prevention**: Advanced fuzzy matching to prevent duplicate trade alerts
+- **Real-time Monitoring**: Live Discord message monitoring with Selenium WebDriver
+- **Verified Trader Support**: Configurable whitelist of trusted trading sources
+- **Session Management**: Persistent Discord login with cookie support
+- **Trade Analytics**: Comprehensive trade data extraction for stocks and options
+- **API Integration**: RESTful API endpoints for external system integration
+- **Persistent Storage**: Built-in caching and signature-based deduplication
 
-## 🛠️ Technology Stack
+## Technology Stack
 
 - **Python 3.8+** - Core application
 - **Selenium WebDriver** - Discord browser automation  
@@ -26,7 +26,7 @@ A sophisticated Discord automation tool that monitors trading channels, parses t
 - **Requests** - HTTP client for API communication
 - **Chrome/Chromium** - Required browser for Discord automation
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Prerequisites
 
@@ -39,7 +39,7 @@ A sophisticated Discord automation tool that monitors trading channels, parses t
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/discord-trading-monitor.git
+   git clone https://github.com/your-username/discord-trading-monitor.git
    cd discord-trading-monitor
    ```
 
@@ -58,8 +58,8 @@ A sophisticated Discord automation tool that monitors trading channels, parses t
    ```python
    # Edit config.py to add your trusted traders
    VERIFIED_TRADERS = {
-       "trader1",
-       "trader2", 
+       "example_trader1",
+       "example_trader2", 
        "your_trusted_source"
    }
    ```
@@ -74,30 +74,28 @@ python discord_monitor.py
 python discord_monitor.py http://your-api-endpoint.com/trades
 ```
 
-## 📋 Configuration
+## Configuration
 
 ### Environment Variables
 
 | Variable | Description | Required |
 |----------|-------------|----------|
-| `OPENAI_API_KEY` | Your OpenAI API key for trade parsing | ✅ Yes |
-| `DISCORD_COOKIES_FILE` | Path to Discord cookies file | ❌ No |
+| `OPENAI_API_KEY` | Your OpenAI API key for trade parsing | Yes |
+| `DISCORD_COOKIES_FILE` | Path to Discord cookies file | No |
 
 ### Verified Traders Configuration
 
-Edit the `VERIFIED_TRADERS` set in `discord_monitor.py`:
+Edit the `VERIFIED_TRADERS` set in `config.py`:
 
 ```python
 VERIFIED_TRADERS = {
-    "leebero",
-    "reeks", 
-    "neothedreamer2020",
-    "*hariseldon*",
+    "example_trader1",
+    "example_trader2", 
     "your_trader_username"
 }
 ```
 
-## 🔧 API Integration
+## API Integration
 
 The monitor can send trade data to external APIs via HTTP POST requests:
 
@@ -139,7 +137,7 @@ The monitor can send trade data to external APIs via HTTP POST requests:
 }
 ```
 
-## 🎮 Interactive Usage
+## Interactive Usage
 
 Once running, the monitor provides several interactive commands:
 
@@ -152,7 +150,7 @@ The monitor will:
 3. Ask you to navigate to your desired trading channel
 4. Begin monitoring for trade messages
 
-## 🔍 How It Works
+## How It Works
 
 ### 1. Message Detection
 - Monitors Discord chat using Selenium WebDriver
@@ -174,7 +172,7 @@ The monitor will:
 - Handles HTTP timeouts and connection errors gracefully
 - Provides detailed logging for debugging
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 discord-trading-monitor/
@@ -192,7 +190,7 @@ discord-trading-monitor/
 └── README.md                      # This file
 ```
 
-## 🧪 Testing
+## Testing
 
 Run the test suite:
 
@@ -207,7 +205,7 @@ python -m pytest tests/ --cov=discord_monitor
 python -m pytest tests/test_trade_parsing.py
 ```
 
-## 🤝 Contributing
+## Contributing
 
 We welcome contributions! Please see our [Contributing Guide](CONTRIBUTING.md) for details.
 
@@ -220,21 +218,20 @@ We welcome contributions! Please see our [Contributing Guide](CONTRIBUTING.md) f
 5. Run tests: `python -m pytest`
 6. Submit a pull request
 
-## 📄 License
+## License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-## ⚠️ Disclaimer
+## Disclaimer
 
 This tool is for educational and informational purposes only. Always verify trading information independently and use proper risk management. The authors are not responsible for any trading losses.
 
-## 🙋‍♂️ Support
+## Support
 
-- **Issues**: [GitHub Issues](https://github.com/yourusername/discord-trading-monitor/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/yourusername/discord-trading-monitor/discussions)
-- **Email**: your-email@example.com
+- **Issues**: [GitHub Issues](https://github.com/your-username/discord-trading-monitor/issues)
+- **Discussions**: [GitHub Discussions](https://github.com/your-username/discord-trading-monitor/discussions)
 
-## 🔮 Roadmap
+## Roadmap
 
 - [ ] Multi-channel monitoring support
 - [ ] WebSocket-based Discord integration
@@ -246,6 +243,3 @@ This tool is for educational and informational purposes only. Always verify trad
 
 ---
 
-⭐ **Star this repository if you find it helpful!**
-
-Made with ❤️ by the trading automation community

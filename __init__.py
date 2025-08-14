@@ -7,8 +7,8 @@ seamless trade tracking and analysis.
 """
 
 __version__ = "1.0.0"
-__author__ = "Discord Trading Monitor Contributors"
-__email__ = "your-email@example.com"
+__author__ = "Anonymous"
+__email__ = ""
 __license__ = "MIT"
 
 from .discord_monitor import (

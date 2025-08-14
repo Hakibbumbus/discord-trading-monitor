@@ -23,12 +23,12 @@ with open('requirements.txt') as f:
 setup(
     name="discord-trading-monitor",
     version="1.0.0",
-    author="Your Name",
-    author_email="your.email@example.com",
+    author="Anonymous",
+    author_email="",
     description="AI-powered Discord trading message monitor with real-time parsing and API integration",
     long_description=long_description,
     long_description_content_type="text/markdown",
-    url="https://github.com/yourusername/discord-trading-monitor",
+    url="https://github.com/discord-trading-monitor",
     packages=find_packages(),
     classifiers=[
         "Development Status :: 4 - Beta",
@@ -82,8 +82,8 @@ setup(
         "openai", "finance", "stocks", "options", "monitoring"
     ],
     project_urls={
-        "Bug Reports": "https://github.com/yourusername/discord-trading-monitor/issues",
-        "Source": "https://github.com/yourusername/discord-trading-monitor",
+        "Bug Reports": "https://github.com/discord-trading-monitor/issues",
+        "Source": "https://github.com/discord-trading-monitor",
         "Documentation": "https://discord-trading-monitor.readthedocs.io/",
     },
     include_package_data=True,

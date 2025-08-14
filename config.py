@@ -33,16 +33,9 @@ DISCORD_COOKIES_FILE = os.getenv("DISCORD_COOKIES_FILE", "discord_cookies.json")
 
 # Verified Traders - Add your trusted trading sources here
 VERIFIED_TRADERS: Set[str] = {
-    "leebero",
-    "reeks", 
-    "neothedreamer2020",
-    "*hariseldon*",
-    "lilsgymdan",
-    "izzygman", 
-    "prophet",
-    "Isidore",
-    "admin",
-    "hubba bubba",
+    "example_trader1",
+    "example_trader2", 
+    "example_trader3",
     # Add your trusted traders here
     # "your_trader_username",
 }

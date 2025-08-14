@@ -52,8 +52,7 @@ except ImportError:
     MAX_CONSECUTIVE_ERRORS = int(os.getenv("MAX_CONSECUTIVE_ERRORS", "10"))
     
     VERIFIED_TRADERS = {
-        "leebero", "reeks", "neothedreamer2020", "*hariseldon*",
-        "lilsgymdan", "izzygman", "prophet", "Isidore", "admin", "hubba bubba"
+        "example_trader1", "example_trader2", "example_trader3"
     }
     config_loaded = False
 
@@ -569,9 +568,9 @@ def monitor_discord_chat(driver, interval=None):
 
 def start_discord_monitor():
     """Initialize and start the Discord monitor in a new browser window."""
-    print("🚀 Starting Discord Trading Monitor")
-    print(f"📊 Monitoring {len(VERIFIED_TRADERS)} verified traders")
-    print(f"🎯 API endpoint: {PORTFOLIO_API_URL}")
+    print("Starting Discord Trading Monitor")
+    print(f"Monitoring {len(VERIFIED_TRADERS)} verified traders")
+    print(f"API endpoint: {PORTFOLIO_API_URL}")
     
     # Create Chrome driver
     driver = create_chrome_driver()
